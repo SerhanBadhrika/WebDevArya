@@ -1,0 +1,24 @@
+.box-R{
+    background-color: red;
+    width: fit-content;
+}
+
+.box-G{
+    background-color: green;
+    width: fit-content;
+}
+
+.box-B{
+    background-color: blue;
+    width: fit-content;
+}
+
+.box-N{
+    background-color: navajowhite;
+    width: fit-content;
+}
+.container{
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+}

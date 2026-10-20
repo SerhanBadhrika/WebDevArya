@@ -5,20 +5,31 @@
 }
 
 .body { 
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Arial, sans-serif;
     background: #eef2ff;
     min-width: 100vh;
 }
+
+
 .container {
     width: 90%;
     max-width: 1200px;
     margin: auto;
+    padding: 50px 0;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: stretch;
     gap: 24px;
 }
+
+h1 { 
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 35px;
+    color: #3730a3;
+}
+
 
 .card {
     flex-grow: 1;
@@ -42,7 +53,7 @@
     border-top: 5px solid #6366f1
 }
 
-card-content h2 { 
+.card-content h2 { 
     margin-bottom: 12px;
     color: #3730a3;
     font-size: 21px;
